@@ -1,9 +1,9 @@
 <div align="center">
-<p align="center"><img src="https://raw.githubusercontent.com/OzarLand/ozarland/main/assets/ozarland-welcome-banner.jpg?v=2" alt="Welcome to OzarLand: signposts to the runbooks, deployment patterns, quick lab, operator skills and community, in front of an island city" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/OzarLand/ozarland/main/assets/ozarland-welcome-banner.jpg?v=3" alt="OzarLand. Learn. Share. Operate OpenStack together. Behind the words, a dark data centre aisle" width="100%"></p>
   
 #  Welcome to OzarLand
 
-**A shared land for better OpenStack operations.**
+**Learn. Share. Operate OpenStack together.**
 
 A community-driven space where OpenStack operators share what they learn running it: fixes, deployment choices,
 experience. Early-stage, independent, open to everyone, whatever tool deployed your cloud.
@@ -23,13 +23,15 @@ experience. Early-stage, independent, open to everyone, whatever tool deployed y
 
 | You are… | Go to |
 |---|---|
-| 🌱 **New to OpenStack** | [LUMO's village](https://academy.ozarland.com/village/): the basic concepts told as a story, then the [newcomer path](https://github.com/OzarLand/ozarland/blob/main/newcomers/README.md): five short pages, read in order |
+| 🌱 **New to OpenStack** | [Cloud basics](https://academy.ozarland.com/village/): why each piece of a cloud exists, then the [newcomer path](https://github.com/OzarLand/ozarland/blob/main/newcomers/README.md): five short pages, read in order |
 | 🎓 **Learning step by step** | [OzarLand Academy](https://academy.ozarland.com/): one learning path, from a disposable lab to production and beyond |
+| ⌨️ **Practising without installing anything** | [OzarLand labs](https://labs.ozarland.com/): real `openstack` and `kolla-ansible` commands on a simulated cloud, in your browser |
 | 🧪 **Want to try OpenStack** | [Quick lab](https://academy.ozarland.com/lab/): one VM, about one hour, one command to delete it |
 | 🔧 **Fixing a problem with a VM** | [VM runbooks](https://academy.ozarland.com/runbooks/#index): find your symptom, follow the steps |
 | 🏗️ **Deploying a platform** | [Deployment patterns](https://academy.ozarland.com/deploy/#index): how platforms are built with Kolla-Ansible, and what each choice implies |
-| ⚙️ **Running Kolla-Ansible day to day** | [Kolla-Ansible Academy](https://academy.ozarland.com/day2/): what each day-2 command really does, studied from the source code, one study per release (Ussuri to 2025.1 Epoxy) |
+| ⚙️ **Running Kolla-Ansible day to day** | [Kolla-Ansible Academy](https://academy.ozarland.com/day2/): what each day-2 command really does, studied from the source code, one study per release (Ussuri to 2026.2 Hibiscus) |
 | 🤖 **Using an AI assistant on call** | [Operator skills](https://academy.ozarland.com/skills/): Claude skills that apply this knowledge and say how well each procedure was tested |
+| 🧠 **Running AI on OpenStack** | [OzarLand AI](https://ai.ozarland.com/): AI from zero, then GPUs, Nova and model serving on your cloud |
 | 🤝 **Ready to contribute** | [Your first contribution](https://github.com/OzarLand/ozarland/blob/main/newcomers/first-contribution.md): start with ten minutes |
 
 💬 A question? [Start a discussion](https://github.com/OzarLand/ozarland/discussions).
@@ -40,7 +42,9 @@ experience. Early-stage, independent, open to everyone, whatever tool deployed y
 flowchart TB
     HUB["ozarland<br/>start here · rules · Discussions"]
     HUB --> AC
-    AC["🎓 ozarland-academy · academy.ozarland.com<br/>LUMO's village · quick lab · deployment patterns ·<br/>Kolla-Ansible day 2 · VM runbooks · production guide ·<br/>OKD lab · operator skills"]
+    AC["🎓 ozarland-academy · academy.ozarland.com<br/>Cloud basics · quick lab · deployment patterns ·<br/>Kolla-Ansible day 2 · VM runbooks · production guide ·<br/>OKD lab · operator skills"]
+    HUB --> LABS["⌨️ ozarland-labs · labs.ozarland.com<br/>labs in your browser"]
+    HUB --> AI["🧠 ozarland-ai · ai.ozarland.com<br/>AI, then AI on OpenStack"]
     BOOK["📖 openstack-the-day-after-tomorrow<br/>the book, source of many runbooks"] -. "draws on" .-> AC
 ```
 
@@ -48,6 +52,8 @@ flowchart TB
 |---|---|
 | 🏠 [ozarland](https://github.com/OzarLand/ozarland) | Start here: the newcomer path, the community rules, the templates, the [Discussions](https://github.com/OzarLand/ozarland/discussions) |
 | 🎓 [ozarland-academy](https://github.com/OzarLand/ozarland-academy) | **[OzarLand Academy](https://academy.ozarland.com/)**, the whole learning path in one repository and one site |
+| ⌨️ [ozarland-labs](https://github.com/OzarLand/ozarland-labs) | [OzarLand labs](https://labs.ozarland.com/), OpenStack and Kolla-Ansible labs that run in your browser |
+| 🧠 [ozarland-ai](https://github.com/OzarLand/ozarland-ai) | [OzarLand AI](https://ai.ozarland.com/), learn AI, then run it on OpenStack |
 | 📖 [openstack-the-day-after-tomorrow](https://github.com/OzarLand/openstack-the-day-after-tomorrow) | [*OpenStack, the Day After Tomorrow*](https://book.ozarland.com/), a free book on operating mission-critical OpenStack platforms |
 
 📦 `openstack-quick-lab`, `kolla-ansible-deployment-patterns`, `openstack-vm-runbooks`, `production-guide`,
