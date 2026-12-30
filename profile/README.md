@@ -1,5 +1,5 @@
 <div align="center">
-<p align="center"><img src="https://raw.githubusercontent.com/OzarLand/ozarland/main/assets/ozarland-welcome-banner.jpg?v=3" alt="OzarLand. Learn. Share. Operate OpenStack together. Behind the words, a dark data centre aisle" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/OzarLand/ozarland/main/assets/ozarland-welcome-banner.jpg?v=4" alt="OzarLand. Learn. Share. Operate OpenStack together. Behind the words, a dark data centre aisle" width="100%"></p>
   
 #  Welcome to OzarLand
 
