@@ -24,9 +24,8 @@ experience. Early-stage, independent, open to everyone, whatever tool deployed y
 | You are… | Go to |
 |---|---|
 | 🌱 **New to OpenStack** | [Cloud basics](https://academy.ozarland.com/village/): why each piece of a cloud exists, then the [newcomer path](https://github.com/OzarLand/ozarland/blob/main/newcomers/README.md): five short pages, read in order |
-| 🎓 **Learning step by step** | [OzarLand Academy](https://academy.ozarland.com/): one learning path, from a disposable lab to production and beyond |
+| 🎓 **Learning step by step** | [OzarLand Academy](https://academy.ozarland.com/): one learning path, from the first concepts to production and beyond |
 | ⌨️ **Practising without installing anything** | [OzarLand labs](https://labs.ozarland.com/): real `openstack` and `kolla-ansible` commands on a simulated cloud, in your browser |
-| 🧪 **Want to try OpenStack** | [Quick lab](https://academy.ozarland.com/lab/): one VM, about one hour, one command to delete it |
 | 🔧 **Fixing a problem with a VM** | [VM runbooks](https://academy.ozarland.com/runbooks/#index): find your symptom, follow the steps |
 | 🏗️ **Deploying a platform** | [Deployment patterns](https://academy.ozarland.com/deploy/#index): how platforms are built with Kolla-Ansible, and what each choice implies |
 | ⚙️ **Running Kolla-Ansible day to day** | [Kolla-Ansible Academy](https://academy.ozarland.com/day2/): what each day-2 command really does, studied from the source code, one study per release (Ussuri to 2026.2 Hibiscus) |
@@ -42,7 +41,7 @@ experience. Early-stage, independent, open to everyone, whatever tool deployed y
 flowchart TB
     HUB["ozarland<br/>start here · rules · Discussions"]
     HUB --> AC
-    AC["🎓 ozarland-academy · academy.ozarland.com<br/>Cloud basics · quick lab · deployment patterns ·<br/>Kolla-Ansible day 2 · VM runbooks · production guide ·<br/>OKD lab · operator skills"]
+    AC["🎓 ozarland-academy · academy.ozarland.com<br/>Cloud basics · deployment patterns ·<br/>Kolla-Ansible day 2 · VM runbooks · production guide ·<br/>investigations · operator skills"]
     HUB --> LABS["⌨️ ozarland-labs · labs.ozarland.com<br/>labs in your browser"]
     HUB --> AI["🧠 ozarland-ai · ai.ozarland.com<br/>AI, then AI on OpenStack"]
     BOOK["📖 openstack-the-day-after-tomorrow<br/>the book, source of many runbooks"] -. "draws on" .-> AC
@@ -56,8 +55,8 @@ flowchart TB
 | 🧠 [ozarland-ai](https://github.com/OzarLand/ozarland-ai) | [OzarLand AI](https://ai.ozarland.com/), learn AI, then run it on OpenStack |
 | 📖 [openstack-the-day-after-tomorrow](https://github.com/OzarLand/openstack-the-day-after-tomorrow) | [*OpenStack, the Day After Tomorrow*](https://book.ozarland.com/), a free book on operating mission-critical OpenStack platforms |
 
-📦 `openstack-quick-lab`, `kolla-ansible-deployment-patterns`, `openstack-vm-runbooks`, `production-guide`,
-`kolla-ansible-academy`, `okd-openstack-lab`, `openstack-upgrade-journeys` and `openstack-operator-skills` moved,
+📦 `kolla-ansible-deployment-patterns`, `openstack-vm-runbooks`, `production-guide`,
+`kolla-ansible-academy`, `openstack-upgrade-journeys` and `openstack-operator-skills` moved,
 with their history, into `ozarland-academy` in November 2026. They are archived (read-only) and their README points
 to the new place. [Current repositories](https://github.com/OzarLand/ozarland/blob/main/docs/repositories.md#current-repositories)
 
